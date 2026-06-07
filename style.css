@@ -1,0 +1,99 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+header {
+    background-color: #1a365d;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: #2b6cb0;
+    text-align: center;
+    padding: 10px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    font-weight: bold;
+}
+nav a:hover {
+    background-color: #4299e1;
+}
+
+main {
+    width: 800px;
+    margin: 20px auto;
+    background: white;
+    padding: 20px;
+    border: 1px solid #cbd5e0;
+}
+
+table, th, td {
+    border: 1px solid #cbd5e0;
+    border-collapse: collapse;
+}
+table {
+    width: 100%;
+    margin-top: 15px;
+}
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+th {
+    background-color: #2b6cb0;
+    color: white;
+}
+
+.gallery-item {
+    border: 1px solid #cbd5e0;
+    padding: 15px;
+    margin-bottom: 20px;
+    text-align: center;
+    background: #f7fafc;
+}
+.gallery-item img {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+    background: white;
+    border: 1px solid #cbd5e0;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+.form-group input, .form-group select, .form-group textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #cbd5e0;
+    box-sizing: border-box;
+}
+button[type="submit"] {
+    background-color: #2b6cb0;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+button[type="submit"]:hover {
+    background-color: #1a365d;
+}
+
+footer {
+    background-color: #1a365d;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}

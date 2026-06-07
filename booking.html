@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Karnival POLLYCC Mega 2026</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>KARNIVAL POLYCC MEGA 2026</h1>
+      <p>Official Participant Registration & Booking Form</p>
+    </header>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="details.html">Event Gallery</a>
+      <a href="booking.html">Registration</a>
+    </nav>
+
+    <main>
+      <h2>Secure Your Competition Slot</h2>
+      <p>Please provide your accurate registration data below.</p>
+
+      <form action="#" method="POST">
+        <div class="form-group">
+          <label for="fullName">Full Name :</label>
+          <input
+            type="text"
+            id="fullName"
+            name="fullName"
+            placeholder="Enter your name"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="userAge">Age Verification (Mandatory Field):</label>
+          <input
+            type="number"
+            id="userAge"
+            name="userAge"
+            placeholder="Enter your current age"
+            min="15"
+            max="30"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="competition">Target Competition Event:</label>
+          <select id="competition" name="competition" required>
+            <option value="">
+              -- Click Here to Select Your Competition Track --
+            </option>
+            <option value="drone">Drone Competition</option>
+            <option value="robotics">AI Robotics Competition</option>
+            <option value="code">Code Design Competition</option>
+            <option value="cooking">Cooking Competition</option>
+            <option value="art">3D Sketch / 3D Art Competition</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="userEmail">Email Address:</label>
+          <input
+            type="email"
+            id="userEmail"
+            name="userEmail"
+            placeholder="example@student.edu.my"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="userNotes">Additional Remarks or Team Background:</label>
+          <textarea
+            id="userNotes"
+            name="userNotes"
+            rows="4"
+            placeholder="Briefly describe your team configuration "
+            required
+          ></textarea>
+        </div>
+
+        <div class="form-group" style="margin-top: 25px">
+          <button type="submit">Submit Registration Booking</button>
+        </div>
+      </form>
+    </main>
+
+    <footer>
+      <p>
+        &copy; 2026 Karnival POLYCC Mega. All Rights Reserved | Designed by
+        Webiture Enterprise.
+      </p>
+    </footer>
+  </body>
+</html>
